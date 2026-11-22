@@ -10,7 +10,10 @@
         title="University of California, Berkeley"
       >
         <img src="{{ '/assets/img/berkeley_seal.svg' | relative_url }}" alt="University of California, Berkeley seal">
-        <span class="navbar-badge-text">University of California, Berkeley</span>
+        <span class="navbar-badge-words">
+          <span class="navbar-badge-motto">Let there be light</span>
+          <span class="navbar-badge-text">University of California, Berkeley</span>
+        </span>
       </a>
       {% if page.permalink == '/' and site.enable_navbar_social %}
         <!-- Social Icons -->
@@ -35,13 +38,20 @@
       <div class="collapse navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
           {% for page in site.pages %}
-            {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
+            {% if page.permalink == '/' %}
+              {% assign about_title = page.title %}
+              {% assign about_nav_title = page.nav_title %}
+            {% endif %}
           {% endfor %}
 
           <!-- About -->
           <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
             <a class="nav-link" href="{{ '/' | relative_url }}">
-              {{- about_title }}
+              {%- if about_nav_title -%}
+                <span class="nav-math" aria-hidden="true">{{ about_nav_title }}</span><span class="sr-only">{{ about_title }}</span>
+              {%- else -%}
+                {{ about_title }}
+              {%- endif %}
               {% if page.permalink == '/' %}
                 <span class="sr-only">(current)</span>
               {% endif %}
@@ -100,7 +110,11 @@
                     {%- assign url = p.url -%}
                   {%- endif %}
                   <a class="nav-link" href="{{ url | relative_url }}">
-                    {{- p.title }}
+                    {%- if p.nav_title -%}
+                      <span class="nav-math" aria-hidden="true">{{ p.nav_title }}</span><span class="sr-only">{{ p.title }}</span>
+                    {%- else -%}
+                      {{ p.title }}
+                    {%- endif %}
                     {% if page.url contains p.url %}
                       <span class="sr-only">(current)</span>
                     {% endif %}

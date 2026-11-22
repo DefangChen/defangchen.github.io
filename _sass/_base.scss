@@ -302,6 +302,22 @@ ul.task-list input[type="checkbox"] {
     color: var(--berkeley-blue);
   }
 
+  // The UC motto (Fiat Lux) as a small kicker line above the university name.
+  .navbar-badge-words {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .navbar-badge-motto {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 0.75rem;
+    font-style: italic;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+    color: var(--global-text-color-light);
+  }
+
   // Once the container reaches the viewport edge there is no corner to pin to,
   // so the badge rejoins the flow and the seal alone carries the affiliation.
   @media (max-width: 900px) {
@@ -309,7 +325,7 @@ ul.task-list input[type="checkbox"] {
     transform: none;
     margin-right: 0.75rem;
 
-    .navbar-badge-text {
+    .navbar-badge-words {
       display: none;
     }
   }
@@ -551,6 +567,24 @@ ul.task-list input[type="checkbox"] {
 // Same color as the navbar "University of California, Berkeley" title.
 .text-berkeley-gold {
   color: var(--berkeley-gold);
+}
+
+// Navbar labels written in TeX (`nav_title` in a page's front matter).
+// The raw TeX stays hidden until MathJax replaces it; if MathJax never
+// loads, it is revealed after 3s so the tab is still visible and clickable.
+.nav-math {
+  visibility: hidden;
+  animation: nav-math-reveal 0s 3s forwards;
+
+  mjx-container {
+    visibility: visible;
+  }
+}
+
+@keyframes nav-math-reveal {
+  to {
+    visibility: visible;
+  }
 }
 
 .wechat-modal {

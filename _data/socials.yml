@@ -39,6 +39,7 @@ alphaxiv_username: defang-chen # your alphaXiv username (alphaxiv.org/@username)
 research_gate_profile: Defang-Chen-3
 semanticscholar_id: 1684692 # your Semantic Scholar ID
 github_username: DefangChen # your GitHub user name
+x_username: defchern # your X handle
 # rss_icon: true # comment this line to hide the RSS icon
 # scopus_id: # your profile on Scopus
 # spotify_id: # your spotify id
@@ -51,7 +52,6 @@ github_username: DefangChen # your GitHub user name
 # wikidata_id: # your wikidata id
 # wikipedia_id: # your wikipedia id (Case sensitive)
 # work_url: # work page URL
-# x_username: # your X handle
 # youtube_id: # your youtube channel id (youtube.com/@<youtube_id>)
 # zotero_username: # your zotero username
 #custom_social: # can be any name here other than the ones already defined above

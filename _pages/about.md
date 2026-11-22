@@ -1,6 +1,7 @@
 ---
 layout: about
 title: about
+nav_title: '\(\mathbb{C}\)' # navbar label only, typeset by MathJax
 permalink: /
 #subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
@@ -38,9 +39,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Postdoctoral Scholar at [UC Berkeley](https://en.wikipedia.org/wiki/University_of_California,_Berkeley), working with Profs. [Jingshen Wang](https://jswangberkeley.github.io/) and [Zeyu Zheng](https://zheng80.github.io/), and affiliated with [Biostatistics](https://publichealth.berkeley.edu/academics/biostatistics) and [BAIR](https://bair.berkeley.edu/). I received my Ph.D. in Computer Science from [Zhejiang University](https://en.wikipedia.org/wiki/Zhejiang_University) with the Outstanding Doctoral Dissertation Award (_Knowledge Distillation on Deep Neural Networks_). I'm listed among the World's Top 2% Scientists (Stanford/Elsevier).
+I am a Postdoctoral Scholar at [UC Berkeley](https://en.wikipedia.org/wiki/University_of_California,_Berkeley), working with Profs. [Jingshen Wang](https://jswangberkeley.github.io/) and [Zeyu Zheng](https://zheng80.github.io/), and affiliated with [Biostatistics](https://publichealth.berkeley.edu/academics/biostatistics){: .text-berkeley-gold} and [Berkeley Artificial Intelligence Research (BAIR)](https://bair.berkeley.edu/){: .text-berkeley-gold}. I received my Ph.D. in Computer Science from [Zhejiang University](https://en.wikipedia.org/wiki/Zhejiang_University) with the Outstanding Doctoral Dissertation Award (_Knowledge Distillation on Deep Neural Networks_). I'm listed among the World's Top 2% Scientists (Stanford/Elsevier).
 
-My research focuses on _diffusion-based generative models_ (theoretical understanding and accelerated sampling) and _knowledge distillation_. I have been fortunate to work with Profs. [Siwei Lyu](https://scholar.google.com/citations?user=wefAEM4AAAAJ), [Can Wang](https://scholar.google.com/citations?user=C63q3HoAAAAJ&hl=en), and [Jian-Ping Mei](https://scholar.google.com/citations?user=GxMZygQAAAAJ&hl=en) on these topics. My broader interests span applied mathematics, physics, statistics, and neuroscience, and I am open to long-term collaborations.
+My research focuses on _generative diffusion models_{: .text-berkeley-gold} (theoretical understanding and accelerated sampling), _knowledge distillation_{: .text-berkeley-gold} and _AI for accelerating research and engineering_{: .text-berkeley-gold}. I have been fortunate to work with Profs. Siwei Lyu, Can Wang, and Jian-Ping Mei on these topics. My broader interests span applied mathematics, physics, statistics, and neuroscience, and I am open to long-term collaborations.
 
 <!-- My Ph.D. advisors were Prof. [Can Wang](https://scholar.google.com/citations?user=C63q3HoAAAAJ) and Prof. [Chun Chen](https://scholar.google.com/citations?user=Co50o54AAAAJ). I have reviewed over 100 papers for top-tier conferences and journals, including serving in senior roles.  -->
 
