@@ -11,14 +11,21 @@ ninja.data = [{
     },
   },{id: "nav-learnbeyond",
           title: "LearnBeyond",
-          description: "Let there be light",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/learn/";
           },
+        },{id: "nav-ℙ",
+          title: "ℙ",
+          description: "Ongoing projects",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/p/";
+          },
         },{id: "nav-π",
           title: "π",
-          description: "Ongoing projects",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/pi/";
@@ -481,6 +488,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://github.com/DefangChen", "_blank");
+        },
+      },{
+        id: 'social-x',
+        title: 'X',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://twitter.com/defchern", "_blank");
         },
       },{
       id: 'light-theme',
