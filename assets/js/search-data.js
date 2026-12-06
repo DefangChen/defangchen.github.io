@@ -30,6 +30,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/pi/";
           },
+        },{id: "nav-𝕊cience",
+          title: "𝕊cience",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/turning-pages/";
+          },
         },{id: "post-a-post-with-plotly-js",
         
           title: "a post with plotly.js",
