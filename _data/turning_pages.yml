@@ -1,0 +1,16 @@
+# Turning Pages: published episodes, in date order.
+# Copy to _data/turning_pages.yml in the site repository. Add one entry per new episode.
+# folder: the episode's materials folder here (not published); url: where its page lives on the site.
+- year: 1543
+  name: On the Revolutions (1543)
+  folder: "On the Revolutions (1543)"
+  page: 1543-de-revolutionibus.html
+  url: /turning-pages/1543-de-revolutionibus.html
+  title: On the Revolutions of the Heavenly Spheres
+  original_title: De revolutionibus orbium coelestium
+  author: Nicolaus Copernicus
+  place: Nuremberg
+  field: astronomy
+  duration: "7:29"
+  summary: How a moving Earth explained the planets' backward loops, why the idea took three centuries to prove, and what it changed.
+  updated: 2026-12-04

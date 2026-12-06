@@ -117,15 +117,11 @@ layout: default
       {{ page.miscellanea | markdownify }}
     {% endif %}
 
-    <!-- Contact note and last-updated (social icons moved under the avatar) -->
+    <!-- Contact note (social icons moved under the avatar) -->
     {% if page.social %}
       <div class="social">
         <div class="contact-note">
           {{ site.contact_note | markdownify }}
-          {% comment %}Append automatic build time as last-updated (uses Jekyll build time site.time){% endcomment %}
-          <div class="last-updated" style="margin-top:0.25rem; font-size:0.9em; color:#555;">
-            Last updated: {{ site.time | date: '%Y-%m-%d %H:%M %Z' }}
-          </div>
         </div>
       </div>
     {% endif %}
