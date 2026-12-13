@@ -86,14 +86,13 @@
   abbr={24-CVPR},
   bibtex_show={true},
   title={Fast ODE-based Sampling for Diffusion Models in Around 5 Steps},
-  author={Zhou, Zhenyu and Chen†, Defang and Wang, Can and Chen, Chun},
+  author={Zhou, Zhenyu and Chen, Defang and Wang, Can and Chen, Chun},
   booktitle=cvpr,
   pages={7777--7786},
   year={2024},
   abstract={Sampling from diffusion models can be treated as solving the corresponding ordinary differential equations (ODEs), with the aim of obtaining an accurate solution with as few number of function evaluations (NFE) as possible. Recently, various fast samplers utilizing higher-order ODE solvers have emerged and achieved better performance than the initial first-order one. However, these numerical methods inherently result in certain approximation errors, which significantly degrades sample quality with extremely small NFE (e.g., around 5). In contrast, based on the geometric observation that each sampling trajectory almost lies in a two-dimensional subspace embedded in the ambient space, we propose Approximate MEan-Direction Solver (AMED-Solver) that eliminates truncation errors by directly learning the mean direction for fast diffusion sampling. Besides, our method can be easily used as a plugin to further improve existing ODE-based samplers. Extensive experiments on image synthesis with the resolution ranging from 32 to 512 demonstrate the effectiveness of our method. With only 5 NFE, we achieve 6.61 FID on CIFAR-10, 10.74 FID on ImageNet 64\times64, and 13.20 FID on LSUN Bedroom.},
   arxiv={2312.00094},
   pdf={2312.00094v3.pdf},
-  selected={true},
   code={https://github.com/zju-pi/diff-sampler},
 }
 
@@ -303,6 +302,19 @@
   code={https://github.com/bhosalems/FisherDistill},
   website={https://bhosalems.github.io/FisherDistill/},
   abstract={Recent advances in diffusion distillation have enabled high-quality image generation in only one or a few network function evaluations (NFEs). Despite their efficiency, aggressively distilled generators often retain a residual distribution gap from their multi-step teachers, motivating recent methods to introduce adversarial refinement with a learned discriminator. In this work, we ask whether such refinement necessarily requires a learned adversarial discriminator. We introduce FisherDistill, a simple alternative based on Fisher linear discriminant analysis. Using intermediate representations from the frozen teacher, we estimate the first- and second-order statistics of real and generated samples and derive a closed-form Fisher direction that maximally separates their feature distributions relative to within-class variation. This direction provides a lightweight refinement signal that complements the original distillation objective without requiring an additional adversarial discriminator or its optimization loop. Across multiple distillation frameworks, our approach consistently improves generation quality over their respective distilled baselines and substantially closes the gap to adversarially refined counterparts.},
+}
+
+@article{wang2026camr,
+  abbr={Technical Report},
+  selected={true},
+  bibtex_show={true},
+  title={Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion},
+  author={Wang, Lu and Zhou, Zhenyu and Wang, Can and Chen, Chun and Zheng, Zeyu and Chen†, Defang},
+  journal={arXiv preprint arXiv:2612.14481},
+  year={2026},
+  arxiv={2612.14481},
+  website={https://zju-pi.github.io/diff-distiller/camr/},
+  abstract={Few-step text-to-image generation can be achieved by distilling a pretrained diffusion model with Distribution Matching Distillation (DMD), or by training a generator directly on data with drifting models. These methods impose distinct training requirements: DMD incurs substantial overhead from training an auxiliary diffusion model, whereas drifting models require large sets of generated samples for each condition to estimate the drifting field. Both limitations arise from estimating the evolving conditional generator distribution. To address this issue, we propose Conditional Attraction and Marginal Repulsion (CAMR), a framework that preserves conditional attraction while defining repulsion against the marginal reference. CAMR combines a teacher-derived field formed from the conditional–unconditional score difference with a sample-derived field that repels from the evolving generator marginal, approximated using a queue shared across conditions. This formulation removes the need for auxiliary score estimation and large sample sets for each condition. Experiments on three Stable Diffusion 3 backbones demonstrate that CAMR achieves superior generation quality while reducing training time by approximately 80% compared to DMD2.},
 }
 
 

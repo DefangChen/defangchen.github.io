@@ -563,10 +563,12 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
-// Gold highlight text, e.g. venue notes in papers.bib `additional_info`.
+// Gold highlight text, in regular weight (Roboto 400, one step above the 300 body text):
+// the about-page highlights ({: .text-berkeley-gold}) and venue notes in papers.bib `additional_info`.
 // Same color as the navbar "University of California, Berkeley" title.
 .text-berkeley-gold {
   color: var(--berkeley-gold);
+  font-weight: 400;
 }
 
 // Navbar labels written in TeX (`nav_title` in a page's front matter).

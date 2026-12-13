@@ -39,14 +39,14 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Postdoctoral Scholar at [UC Berkeley](https://en.wikipedia.org/wiki/University_of_California,_Berkeley), affiliated with [Biostatistics](https://publichealth.berkeley.edu/academics/biostatistics){: .text-berkeley-gold} and [Berkeley Artificial Intelligence Research (BAIR)](https://bair.berkeley.edu/){: .text-berkeley-gold}. I received my Ph.D. in Computer Science from [Zhejiang University](https://en.wikipedia.org/wiki/Zhejiang_University) with the Outstanding Doctoral Dissertation Award (_Knowledge Distillation on Deep Neural Networks_{: .text-berkeley-gold}). I'm listed among the World's Top 2% Scientists (Stanford/Elsevier).
+I am a Postdoctoral Scholar at [UC Berkeley](https://en.wikipedia.org/wiki/University_of_California,_Berkeley), working with [Jingshen Wang](https://jswangberkeley.github.io/), Associate Professor of **Biostatistics and Statistics**{: .text-berkeley-gold}. I am also affiliated with [Berkeley Artificial Intelligence Research (BAIR)](https://bair.berkeley.edu/){: .text-berkeley-gold}. I received my Ph.D. in Computer Science from [Zhejiang University](https://en.wikipedia.org/wiki/Zhejiang_University) with the Outstanding Doctoral Dissertation Award (_Knowledge Distillation on Deep Neural Networks_{: .text-berkeley-gold}). I'm listed among the World's Top 2% Scientists (Stanford/Elsevier).
 
-My research focuses on _generative diffusion models_{: .text-berkeley-gold} (theoretical understanding and accelerated sampling), and _AI for accelerating research and engineering_{: .text-berkeley-gold}.
+My research focuses on _generative diffusion models_{: .text-berkeley-gold} (theoretical understanding and accelerated sampling) and _AI for accelerating research and engineering_{: .text-berkeley-gold}.
 My broader interests span applied mathematics, physics, statistics, and neuroscience, and I am open to long-term collaborations.
 
 <!-- My Ph.D. advisors were Prof. [Can Wang](https://scholar.google.com/citations?user=C63q3HoAAAAJ) and Prof. [Chun Chen](https://scholar.google.com/citations?user=Co50o54AAAAJ). I have reviewed over 100 papers for top-tier conferences and journals, including serving in senior roles.
 I have been fortunate to work with Profs. Siwei Lyu, Can Wang, and Jian-Ping Mei on these topics.
-working with Profs. [Jingshen Wang](https://jswangberkeley.github.io/) and [Zeyu Zheng](https://zheng80.github.io/), and
+working with  and [Zeyu Zheng](https://zheng80.github.io/), and
 -->
 
-**Prospective Cal undergraduates:** Due to the high volume of inquiries, I may only consider students who understand at least one of my previous works.
+**Prospective Cal undergraduates:** Due to the high volume of inquiries, I can only consider students who understand at least one of my previous papers.

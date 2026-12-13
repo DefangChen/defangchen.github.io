@@ -1,6 +1,6 @@
-# Turning Pages: published episodes, in date order.
-# Copy to _data/turning_pages.yml in the site repository. Add one entry per new episode.
-# folder: the episode's materials folder here (not published); url: where its page lives on the site.
+# Turning Pages episodes published on this site, in date order (the 𝕊cience tab).
+# Entries are copied verbatim from episodes.yml in the series folder, which also lists
+# episodes not yet published: add an entry here only when its page and MP3 are in turning-pages/.
 - year: 1543
   name: On the Revolutions (1543)
   folder: "On the Revolutions (1543)"
@@ -13,4 +13,17 @@
   field: astronomy
   duration: "7:29"
   summary: How a moving Earth explained the planets' backward loops, why the idea took three centuries to prove, and what it changed.
+  updated: 2026-12-04
+- year: 1609
+  name: New Astronomy (1609)
+  folder: "New Astronomy (1609)"
+  page: 1609-astronomia-nova.html
+  url: /turning-pages/1609-astronomia-nova.html
+  title: New Astronomy
+  original_title: Astronomia nova
+  author: Johannes Kepler
+  place: Heidelberg
+  field: astronomy, physics
+  duration: "7:13"
+  summary: How eight minutes of arc in Tycho Brahe's data broke the perfect circles, led Kepler to the ellipse and equal areas, and turned astronomy into physics.
   updated: 2026-12-04
