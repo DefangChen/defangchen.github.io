@@ -1,7 +1,8 @@
 ---
 layout: about
 title: about
-nav_title: '\(\mathbb{C}\)' # navbar label only, typeset by MathJax
+nav_title: '\(\mathbb{H}\mathrm{ome}\)' # navbar label only, typeset by MathJax; "ome" sits inside the math so it appears with the ℍ
+nav_order: 5 # the home tab's place in the navbar: first, before 𝓛 (6)
 permalink: /
 #subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
@@ -40,7 +41,6 @@ latest_posts:
 ---
 
 I am a Postdoctoral Scholar at [UC Berkeley](https://en.wikipedia.org/wiki/University_of_California,_Berkeley), working with [Jingshen Wang](https://jswangberkeley.github.io/), Associate Professor of **Biostatistics and Statistics**{: .text-berkeley-gold}. I am also affiliated with [Berkeley Artificial Intelligence Research (BAIR)](https://bair.berkeley.edu/){: .text-berkeley-gold}. I received my Ph.D. in Computer Science from [Zhejiang University](https://en.wikipedia.org/wiki/Zhejiang_University) with the Outstanding Doctoral Dissertation Award (_Knowledge Distillation on Deep Neural Networks_{: .text-berkeley-gold}). I'm listed among the World's Top 2% Scientists (Stanford/Elsevier).
-
 My research focuses on _generative diffusion models_{: .text-berkeley-gold} (theoretical understanding and accelerated sampling) and _AI for accelerating research and engineering_{: .text-berkeley-gold}.
 My broader interests span applied mathematics, physics, statistics, and neuroscience, and I am open to long-term collaborations.
 

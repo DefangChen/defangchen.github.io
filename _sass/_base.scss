@@ -563,12 +563,19 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
-// Gold highlight text, in regular weight (Roboto 400, one step above the 300 body text):
+// Gold highlight text, in medium weight (Roboto 500, the theme's weight for **bold** text),
+// so links, italics and **bold** highlights all match:
 // the about-page highlights ({: .text-berkeley-gold}) and venue notes in papers.bib `additional_info`.
 // Same color as the navbar "University of California, Berkeley" title.
 .text-berkeley-gold {
   color: var(--berkeley-gold);
-  font-weight: 400;
+  font-weight: 500;
+}
+
+// Links in the about-page bio (the body of _pages/about.md, wrapped in .about-bio by
+// _layouts/about.liquid) use the same medium weight as the gold highlights.
+.about-bio a {
+  font-weight: 500;
 }
 
 // Navbar labels written in TeX (`nav_title` in a page's front matter).
