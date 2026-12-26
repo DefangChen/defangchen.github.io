@@ -23,12 +23,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/p/";
           },
-        },{id: "nav-π",
-          title: "π",
-          description: "",
+        },{id: "nav-ℂollaborators",
+          title: "ℂollaborators",
+          description: "Working together on generative diffusion models",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/pi/";
+            window.location.href = "/collabs/";
           },
         },{id: "nav-𝕊cience",
           title: "𝕊cience",
